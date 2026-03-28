@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZeroLoss — Forensic & Cybersecurity Solutions</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="zeroloss.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')">
+      <div class="nav-mark">ZL</div>
+      Zero<span>Loss</span>
+    </div>
+    <ul class="nav-links">
+      <li><a onclick="showPage('home')"     data-page="home"     class="active">Home</a></li>
+      <li><a onclick="showPage('services')" data-page="services">Services</a></li>
+      <li><a onclick="showPage('about')"    data-page="about">About</a></li>
+      <li><a onclick="showPage('contact')"  data-page="contact">Contact</a></li>
+    </ul>
+    <button class="btn btn-gold" onclick="showPage('contact')" style="padding:.6rem 1.3rem;font-size:.8rem;">
+      Get Consultation
+    </button>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-label">// Forensic Solutions Provider</div>
+          <h1>Digital Forensics<br>You Can <em>Trust</em><br>In Court</h1>
+          <p>ZeroLoss delivers precision forensic investigation, malware analysis, data recovery, and intelligence services, with the rigor that corporate and legal proceedings demand.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-gold"  onclick="showPage('services')">Explore Services</button>
+            <button class="btn btn-ghost" onclick="showPage('contact')">Request Consultation</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-card-grid">
+            <div class="hero-card" onclick="showPage('services')">
+              <div class="hero-card-icon">🦠</div>
+              <h4>Malware Analysis</h4>
+              <p>Static & dynamic reverse engineering</p>
+            </div>
+            <div class="hero-card" onclick="showPage('services')">
+              <div class="hero-card-icon">🗂️</div>
+              <h4>File Recovery</h4>
+              <p>Deep forensic data carving</p>
+            </div>
+            <div class="hero-card" onclick="showPage('services')">
+              <div class="hero-card-icon">🔭</div>
+              <h4>OSINT</h4>
+              <p>Open-source intelligence gathering</p>
+            </div>
+            <div class="hero-card" onclick="showPage('services')">
+              <div class="hero-card-icon">🎓</div>
+              <h4>Awareness Training</h4>
+              <p>Scenario-driven security programs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="wrap">
+      <div class="stats-inner">
+        <div class="stat-item"><span class="stat-n">500+</span><span class="stat-l">Cases Resolved</span></div>
+        <div class="stat-item"><span class="stat-n">99%</span><span class="stat-l">Evidence Admissibility</span></div>
+        <div class="stat-item"><span class="stat-n">24/7</span><span class="stat-l">Emergency Response</span></div>
+        <div class="stat-item"><span class="stat-n">12+</span><span class="stat-l">Years Experience</span></div>
+        <div class="stat-item"><span class="stat-n">100%</span><span class="stat-l">Chain-of-Custody</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="sec">
+    <div class="wrap">
+      <div style="text-align:center" class="rv">
+        <div class="eyebrow center">Our Core Services</div>
+        <h2>Forensic Solutions Built<br>for Every Scenario</h2>
+        <p style="max-width:480px;margin:.9rem auto 0">From breach investigation to preventative training, ZeroLoss covers the full spectrum of digital forensic needs.</p>
+      </div>
+      <div class="home-svc-grid rv">
+        <div class="home-svc-card" onclick="showPage('services')">
+          <div class="svc-num">01 ——</div>
+          <div class="svc-icon-w">🦠</div>
+          <h3>Malware Analysis</h3>
+          <p>Static and dynamic analysis to reverse-engineer malicious code and expose attacker behavior, persistence, and intent.</p>
+          <div class="svc-arrow">Learn more →</div>
+        </div>
+        <div class="home-svc-card" onclick="showPage('services')">
+          <div class="svc-num">02 ——</div>
+          <div class="svc-icon-w">🗂️</div>
+          <h3>File Recovery</h3>
+          <p>Advanced data carving from damaged, encrypted, or wiped media — recovering deleted files and reconstructing evidence chains.</p>
+          <div class="svc-arrow">Learn more →</div>
+        </div>
+        <div class="home-svc-card" onclick="showPage('services')">
+          <div class="svc-num">03 ——</div>
+          <div class="svc-icon-w">🔭</div>
+          <h3>OSINT Investigations</h3>
+          <p>Intelligence gathering to profile threat actors, trace digital footprints, and monitor exposure across the surface and dark web.</p>
+          <div class="svc-arrow">Learn more →</div>
+        </div>
+        <div class="home-svc-card" onclick="showPage('services')">
+          <div class="svc-num">04 ——</div>
+          <div class="svc-icon-w">🎓</div>
+          <h3>Awareness Training</h3>
+          <p>Scenario-based security training programs to fortify your human layer against phishing, social engineering, and insider threats.</p>
+          <div class="svc-arrow">Learn more →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / CERTS BAR -->
+  <div class="trust-bar">
+    <div class="wrap">
+      <div class="trust-inner">
+        <span class="trust-label">Certified Expertise</span>
+        <div class="trust-certs">
+          <div class="cert-b">CHFI</div>
+          <div class="cert-b">CEH</div>
+          <div class="cert-b">GCFE</div>
+          <div class="cert-b">GCFA</div>
+          <div class="cert-b">CISSP</div>
+          <div class="cert-b">EnCE</div>
+          <div class="cert-b">GREM</div>
+          <div class="cert-b">CySA+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY ZEROLOSS -->
+  <section class="sec bg-off">
+    <div class="wrap">
+      <div class="why-grid">
+        <div class="why-vis rv">
+          <div class="why-stat-grid">
+            <div class="why-stat"><span class="why-stat-n">500+</span><span class="why-stat-l">Forensic Cases</span></div>
+            <div class="why-stat"><span class="why-stat-n">48h</span><span class="why-stat-l">Avg. Report Delivery</span></div>
+            <div class="why-stat"><span class="why-stat-n">100%</span><span class="why-stat-l">Court-Admissible</span></div>
+            <div class="why-stat"><span class="why-stat-n">24/7</span><span class="why-stat-l">Emergency Hotline</span></div>
+          </div>
+        </div>
+        <div class="rv rv2">
+          <div class="eyebrow">Why ZeroLoss</div>
+          <h2>The Forensic Partner That Stands Behind Its Findings</h2>
+          <div class="dg"></div>
+          <p>We don't just find evidence, we preserve, document, and present it with the rigor that legal, regulatory, and corporate environments demand.</p>
+          <div class="why-list">
+            <div class="why-item">
+              <div class="why-check">✓</div>
+              <div><h4>Local Forensic Presence</h4><p>On-the-ground analysts who understand local legal frameworks, ensuring compliance and court-readiness.</p></div>
+            </div>
+            <div class="why-item">
+              <div class="why-check">✓</div>
+              <div><h4>Dedicated Case Analyst Pairs</h4><p>Every case is assigned a dedicated analyst pair, ensuring continuity and accountability from intake to report.</p></div>
+            </div>
+            <div class="why-item">
+              <div class="why-check">✓</div>
+              <div><h4>Strict Chain of Custody</h4><p>All evidence collected follows internationally recognized forensic protocols, ensuring findings are defensible.</p></div>
+            </div>
+            <div class="why-item">
+              <div class="why-check">✓</div>
+              <div><h4>Industry Certifications</h4><p>Our team holds CHFI, GCFE, GCFA, CISSP, and EnCE — translating credentials into investigative competence.</p></div>
+            </div>
+          </div>
+          <button class="btn btn-navy" onclick="showPage('about')" style="margin-top:1.8rem">About Our Team</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec">
+    <div class="wrap">
+      <div style="text-align:center" class="rv">
+        <div class="eyebrow center">Our Process</div>
+        <h2>A Rigorous Five-Step<br>Investigation Framework</h2>
+      </div>
+      <div class="process-row rv">
+        <div class="proc-step"><div class="step-n">01</div><h4>Intake & Scoping</h4><p>Understand the incident and establish legal authority to proceed.</p></div>
+        <div class="proc-step"><div class="step-n">02</div><h4>Evidence Acquisition</h4><p>Forensically preserve all digital artifacts with hash verification.</p></div>
+        <div class="proc-step"><div class="step-n">03</div><h4>Analysis</h4><p>Deep technical examination using industry-standard forensic tools.</p></div>
+        <div class="proc-step"><div class="step-n">04</div><h4>Reporting</h4><p>Structured findings in technical and executive formats.</p></div>
+        <div class="proc-step"><div class="step-n">05</div><h4>Remediation</h4><p>Actionable recommendations to address identified vulnerabilities.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="wrap rv">
+      <div class="eyebrow center" style="color:var(--gold)">Get Started</div>
+      <h2>Ready to Open Your Case?</h2>
+      <p>Whether you're responding to an active incident or building proactive defenses, our team is ready 24/7.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold"  onclick="showPage('contact')">Request Consultation</button>
+        <button class="btn btn-white" onclick="showPage('services')">View All Services</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <div class="foot-logo"><div class="foot-mark">ZL</div>Zero<span>Loss</span></div>
+          <p>Specialized forensic solutions with precision, integrity, and legal rigor.</p>
+        </div>
+        <div class="foot-col"><h5>Navigation</h5><ul>
+          <li><span onclick="showPage('home')">Home</span></li>
+          <li><span onclick="showPage('services')">Services</span></li>
+          <li><span onclick="showPage('about')">About Us</span></li>
+          <li><span onclick="showPage('contact')">Contact</span></li>
+        </ul></div>
+        <div class="foot-col"><h5>Services</h5><ul>
+          <li><span onclick="showPage('services')">Malware Analysis</span></li>
+          <li><span onclick="showPage('services')">File Recovery</span></li>
+          <li><span onclick="showPage('services')">OSINT Investigations</span></li>
+          <li><span onclick="showPage('services')">Awareness Training</span></li>
+        </ul></div>
+        <div class="foot-col"><h5>Contact</h5>
+          <div class="fci"><span class="fc-label">Email</span><span>contact@zeroloss.io</span></div>
+          <div class="fci"><span class="fc-label">Phone</span><span>+855 12 345 6789</span></div>
+          <div class="fci"><span class="fc-label">Hours</span><span>24/7 Emergency Line</span></div>
+          <div class="fci"><span class="fc-label">Based</span><span>Phnom Penh, Cambodia</span></div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2025 ZeroLoss Forensic Solutions. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></span>
+      </div>
+    </div>
+  </footer>
+</div><!-- /page-home -->
+
+
+<!-- ══════════════════════════════════════
+     SERVICES PAGE
+══════════════════════════════════════ -->
+<div id="page-services" class="page">
+
+  <!-- PAGE HERO -->
+  <div class="ph">
+    <div class="wrap">
+      <span class="ph-label">// Our Services</span>
+      <h1>Forensic Services<br>Built on Precision</h1>
+      <p>Four specialist service lines, each backed by certified expertise, rigorous methodology, and court-admissible outcomes.</p>
+      <div class="breadcrumb">
+        <span class="bc-link" onclick="showPage('home')">Home</span>&nbsp;/&nbsp;<span>Services</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+
+      <!-- TABS -->
+      <div class="svc-tabs">
+        <div class="svc-tab active" onclick="switchTab('malware',this)">
+          <div class="tab-num">01</div><div class="tab-icon">🦠</div>
+          <h4>Malware Analysis</h4><p>Reverse engineering & threat attribution</p>
+        </div>
+        <div class="svc-tab" onclick="switchTab('recovery',this)">
+          <div class="tab-num">02</div><div class="tab-icon">🗂️</div>
+          <h4>File Recovery</h4><p>Data carving & evidence preservation</p>
+        </div>
+        <div class="svc-tab" onclick="switchTab('osint',this)">
+          <div class="tab-num">03</div><div class="tab-icon">🔭</div>
+          <h4>OSINT</h4><p>Intelligence gathering & actor profiling</p>
+        </div>
+        <div class="svc-tab" onclick="switchTab('training',this)">
+          <div class="tab-num">04</div><div class="tab-icon">🎓</div>
+          <h4>Awareness Training</h4><p>Scenario-driven security education</p>
+        </div>
+      </div>
+
+      <!-- PANEL: MALWARE -->
+      <div id="tab-malware" class="svc-panel active">
+        <div class="svc-detail-grid">
+          <div class="svc-body">
+            <div class="svc-badge">01 / Malware Analysis</div>
+            <div class="eyebrow">Threat Intelligence</div>
+            <h2>Understand What the Malware Was Really Doing</h2>
+            <div class="dg"></div>
+            <p>When a security incident occurs, understanding the malware involved is critical to determining the full scope of the breach, the attacker's objectives, and the data at risk. ZeroLoss provides comprehensive static and dynamic malware analysis that goes far beyond antivirus detection.</p>
+            <p>Our analysts reverse-engineer malicious binaries, inspect network behavior, extract indicators of compromise, and trace attacker infrastructure — providing the intelligence you need to contain the threat and prevent recurrence.</p>
+            <div class="cap-grid">
+              <div class="cap-item">Static Code Analysis</div>
+              <div class="cap-item">Dynamic Behavioral Analysis</div>
+              <div class="cap-item">Sandbox Execution</div>
+              <div class="cap-item">Reverse Engineering</div>
+              <div class="cap-item">IOC Extraction</div>
+              <div class="cap-item">C2 Infrastructure Mapping</div>
+              <div class="cap-item">Threat Attribution</div>
+              <div class="cap-item">YARA Rule Creation</div>
+            </div>
+            <button class="btn btn-navy" onclick="showPage('contact')" style="margin-top:1.8rem">Request Malware Analysis</button>
+          </div>
+          <div class="svc-vis-panel">
+            <div class="svc-vis-head">
+              <div class="svc-vis-icon">🦠</div>
+              <div><h4>Analysis Workflow</h4><span>Standard Engagement Process</span></div>
+            </div>
+            <div class="svc-vis-body">
+              <div class="pvs">
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">01</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Sample Intake & Hashing</h5><p>Secure receipt and SHA256/MD5 verification of all submitted samples.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">02</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Static Analysis</h5><p>Disassembly, string extraction, PE header examination, and code deobfuscation.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">03</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Sandbox Execution</h5><p>Controlled dynamic execution to observe file system, registry, and network behavior.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">04</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>IOC Extraction</h5><p>Extraction of all indicators — IPs, domains, hashes, mutexes, file paths.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">05</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Report & Briefing</h5><p>Technical and executive reports delivered within agreed SLA.</p></div></div>
+              </div>
+              <div class="del-box"><h5>Deliverables</h5><ul>
+                <li>Detailed technical analysis report</li>
+                <li>Executive summary</li>
+                <li>Full IOC list (CSV/STIX/MISP)</li>
+                <li>YARA detection rules</li>
+                <li>Remediation recommendations</li>
+              </ul></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL: FILE RECOVERY -->
+      <div id="tab-recovery" class="svc-panel">
+        <div class="svc-detail-grid">
+          <div class="svc-body">
+            <div class="svc-badge">02 / File Recovery</div>
+            <div class="eyebrow">Data & Evidence Recovery</div>
+            <h2>Recover What Was Deleted, Encrypted, or Lost</h2>
+            <div class="dg"></div>
+            <p>Data loss — whether from ransomware, hardware failure, accidental deletion, or deliberate destruction — can be catastrophic. ZeroLoss applies advanced forensic data recovery techniques to reconstruct files and digital artifacts from even the most compromised media.</p>
+            <p>Our recovery work follows strict forensic protocols, ensuring all recovered evidence is preserved in a form suitable for legal proceedings, insurance claims, or internal investigations.</p>
+            <div class="cap-grid">
+              <div class="cap-item">File Carving</div>
+              <div class="cap-item">Deleted File Recovery</div>
+              <div class="cap-item">RAID Reconstruction</div>
+              <div class="cap-item">Ransomware Decryption</div>
+              <div class="cap-item">Damaged Disk Recovery</div>
+              <div class="cap-item">Filesystem Reconstruction</div>
+              <div class="cap-item">Email & Database Recovery</div>
+              <div class="cap-item">Mobile Device Extraction</div>
+            </div>
+            <button class="btn btn-navy" onclick="showPage('contact')" style="margin-top:1.8rem">Request File Recovery</button>
+          </div>
+          <div class="svc-vis-panel">
+            <div class="svc-vis-head">
+              <div class="svc-vis-icon">🗂️</div>
+              <div><h4>Recovery Workflow</h4><span>Standard Engagement Process</span></div>
+            </div>
+            <div class="svc-vis-body">
+              <div class="pvs">
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">01</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Media Assessment</h5><p>Physical and logical condition assessment of all submitted storage media.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">02</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Forensic Imaging</h5><p>Bit-for-bit cloning with write-blockers to preserve original evidence integrity.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">03</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Deep Carving</h5><p>Signature-based file carving across unallocated and slack space.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">04</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Validation & Documentation</h5><p>Hash verification and chain-of-custody documentation for all recovered files.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">05</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Delivery & Debrief</h5><p>Secure transfer of recovered data with full recovery report.</p></div></div>
+              </div>
+              <div class="del-box"><h5>Deliverables</h5><ul>
+                <li>Recovered file set (encrypted transfer)</li>
+                <li>Recovery rate report</li>
+                <li>Chain-of-custody documentation</li>
+                <li>Forensic acquisition certificate</li>
+                <li>Recommendations for data protection</li>
+              </ul></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL: OSINT -->
+      <div id="tab-osint" class="svc-panel">
+        <div class="svc-detail-grid">
+          <div class="svc-body">
+            <div class="svc-badge">03 / OSINT Investigations</div>
+            <div class="eyebrow">Intelligence & Investigations</div>
+            <h2>Find the People Behind the Threats</h2>
+            <div class="dg"></div>
+            <p>Open-source intelligence (OSINT) is one of the most powerful investigative tools available. ZeroLoss conducts structured, legally sound OSINT investigations to build comprehensive intelligence profiles on threat actors, fraudulent entities, and persons of interest.</p>
+            <p>We operate across the surface web, deep web, and dark web — correlating digital footprints, social profiles, leaked credentials, and infrastructure data to expose individuals or groups behind malicious activity.</p>
+            <div class="cap-grid">
+              <div class="cap-item">Threat Actor Profiling</div>
+              <div class="cap-item">Dark Web Monitoring</div>
+              <div class="cap-item">Social Media Intelligence</div>
+              <div class="cap-item">IP & Domain Attribution</div>
+              <div class="cap-item">Credential Leak Analysis</div>
+              <div class="cap-item">Geolocation Analysis</div>
+              <div class="cap-item">Corporate Due Diligence</div>
+              <div class="cap-item">Fraud Investigation</div>
+            </div>
+            <button class="btn btn-navy" onclick="showPage('contact')" style="margin-top:1.8rem">Request OSINT Investigation</button>
+          </div>
+          <div class="svc-vis-panel">
+            <div class="svc-vis-head">
+              <div class="svc-vis-icon">🔭</div>
+              <div><h4>OSINT Workflow</h4><span>Standard Engagement Process</span></div>
+            </div>
+            <div class="svc-vis-body">
+              <div class="pvs">
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">01</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Objective Definition</h5><p>Define investigation scope, targets, and legal authority.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">02</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Surface Web Collection</h5><p>Passive gathering from public sources — social media, corporate registries, news.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">03</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Deep & Dark Web Research</h5><p>Monitoring of forums, marketplaces, and leak databases for exposure.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">04</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Correlation & Attribution</h5><p>Cross-referencing data points to build a verified intelligence picture.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">05</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Intelligence Report</h5><p>Structured report ready for legal, law enforcement, or executive use.</p></div></div>
+              </div>
+              <div class="del-box"><h5>Deliverables</h5><ul>
+                <li>Intelligence assessment report</li>
+                <li>Threat actor profile dossier</li>
+                <li>Evidence archive (time-stamped)</li>
+                <li>Exposure & risk summary</li>
+                <li>Law enforcement handoff package</li>
+              </ul></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL: TRAINING -->
+      <div id="tab-training" class="svc-panel">
+        <div class="svc-detail-grid">
+          <div class="svc-body">
+            <div class="svc-badge">04 / Awareness Training</div>
+            <div class="eyebrow">Security Education</div>
+            <h2>Your People Are Your Most Important Security Control</h2>
+            <div class="dg"></div>
+            <p>Technology alone cannot defend an organization. Human error remains the leading cause of security incidents globally. ZeroLoss delivers scenario-driven, measurable security awareness training programs that transform your workforce into an active line of defense.</p>
+            <p>Our training is tailored to your industry, your threat landscape, and your team's skill level — going far beyond compliance checkbox exercises to build genuine security instincts.</p>
+            <div class="cap-grid">
+              <div class="cap-item">Phishing Simulations</div>
+              <div class="cap-item">Social Engineering Defense</div>
+              <div class="cap-item">Incident Reporting Training</div>
+              <div class="cap-item">Tabletop Exercises</div>
+              <div class="cap-item">Executive Briefings</div>
+              <div class="cap-item">Compliance Training</div>
+              <div class="cap-item">Insider Threat Awareness</div>
+              <div class="cap-item">Certification Programs</div>
+            </div>
+            <button class="btn btn-navy" onclick="showPage('contact')" style="margin-top:1.8rem">Request Training Program</button>
+          </div>
+          <div class="svc-vis-panel">
+            <div class="svc-vis-head">
+              <div class="svc-vis-icon">🎓</div>
+              <div><h4>Training Workflow</h4><span>Standard Program Structure</span></div>
+            </div>
+            <div class="svc-vis-body">
+              <div class="pvs">
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">01</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Needs Assessment</h5><p>Baseline phishing test and risk profile to identify knowledge gaps.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">02</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Program Design</h5><p>Custom curriculum aligned to your industry and threat exposure.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">03</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Training Delivery</h5><p>Interactive sessions — in-person or virtual — with scenario simulations.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">04</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Simulation & Testing</h5><p>Controlled phishing campaigns and tabletop exercises to test retention.</p></div></div>
+                <div class="pvs-item"><div class="pvs-left"><div class="pvs-dot">05</div><div class="pvs-line"></div></div><div class="pvs-content"><h5>Measurement & Report</h5><p>Before/after metrics, certification records, and improvement roadmap.</p></div></div>
+              </div>
+              <div class="del-box"><h5>Deliverables</h5><ul>
+                <li>Pre/post assessment results</li>
+                <li>Training completion certificates</li>
+                <li>Phishing simulation results</li>
+                <li>Risk reduction report</li>
+                <li>12-month awareness calendar</li>
+              </ul></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="wrap">
+      <div class="eyebrow center" style="color:var(--gold)">Start Today</div>
+      <h2>Not Sure Which Service You Need?</h2>
+      <p>Our forensic consultants will help identify the right approach — at no obligation.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold"  onclick="showPage('contact')">Free Consultation</button>
+        <button class="btn btn-white" onclick="showPage('about')">Meet Our Team</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><div class="foot-logo"><div class="foot-mark">ZL</div>Zero<span>Loss</span></div><p>Specialized forensic solutions with precision, integrity, and legal rigor.</p></div>
+      <div class="foot-col"><h5>Navigation</h5><ul><li><span onclick="showPage('home')">Home</span></li><li><span onclick="showPage('services')">Services</span></li><li><span onclick="showPage('about')">About Us</span></li><li><span onclick="showPage('contact')">Contact</span></li></ul></div>
+      <div class="foot-col"><h5>Services</h5><ul><li><span onclick="showPage('services')">Malware Analysis</span></li><li><span onclick="showPage('services')">File Recovery</span></li><li><span onclick="showPage('services')">OSINT Investigations</span></li><li><span onclick="showPage('services')">Awareness Training</span></li></ul></div>
+      <div class="foot-col"><h5>Contact</h5><div class="fci"><span class="fc-label">Email</span><span>contact@zeroloss.io</span></div><div class="fci"><span class="fc-label">Phone</span><span>+855 XX XXX XXXX</span></div><div class="fci"><span class="fc-label">Hours</span><span>24/7 Emergency Line</span></div><div class="fci"><span class="fc-label">Based</span><span>Phnom Penh, Cambodia</span></div></div>
+    </div>
+    <div class="foot-bottom"><span>© 2025 ZeroLoss Forensic Solutions. All rights reserved.</span><span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></span></div>
+  </div></footer>
+</div><!-- /page-services -->
+
+
+<!-- ══════════════════════════════════════
+     ABOUT PAGE
+══════════════════════════════════════ -->
+<div id="page-about" class="page">
+  <div class="ph"><div class="wrap">
+    <span class="ph-label">// About ZeroLoss</span>
+    <h1>Built on Integrity.<br>Driven by Evidence.</h1>
+    <p>ZeroLoss was founded with one conviction, every digital incident deserves a thorough, honest, and legally defensible investigation.</p>
+    <div class="breadcrumb"><span class="bc-link" onclick="showPage('home')">Home</span>&nbsp;/&nbsp;<span>About</span></div>
+  </div></div>
+
+  <!-- MISSION -->
+  <section class="sec"><div class="wrap">
+    <div class="about-grid">
+      <div class="about-vis rv">
+        <div class="mission-quote">"We leave <em>no evidence</em> behind — and neither should you."</div>
+        <div class="mission-auth">
+          <div class="m-av">ZL</div>
+          <div><div class="m-name">ZeroLoss Leadership</div><div class="m-role">Forensic Operations Division</div></div>
+        </div>
+      </div>
+      <div class="rv rv2">
+        <div class="eyebrow">Our Mission</div>
+        <h2>Forensic Truth in a World of Digital Complexity</h2>
+        <div class="dg"></div>
+        <p style="margin-bottom:1rem">ZeroLoss was founded on a single conviction: every digital incident deserves a thorough, impartial, and legally defensible investigation.</p>
+        <p style="margin-bottom:1rem">We operate at the intersection of deep technical forensics and rigorous investigative discipline — ensuring that every piece of evidence we handle is preserved, analyzed, and presented with the integrity that courts, regulators, and executives demand.</p>
+        <p>Based in Phnom Penh with regional reach across Southeast Asia, ZeroLoss serves corporations, financial institutions, law enforcement agencies, and legal counsel who need forensic answers they can stand behind.</p>
+        <button class="btn btn-navy" onclick="showPage('services')" style="margin-top:1.8rem">Explore Our Services</button>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- ABOUT STATS -->
+  <div style="background:var(--navy);padding:.5rem 0"><div class="wrap">
+    <div class="about-stats-row">
+      <div class="ab-stat"><span class="ab-stat-n">500+</span><span class="ab-stat-l">Cases Completed</span></div>
+      <div class="ab-stat"><span class="ab-stat-n">12+</span><span class="ab-stat-l">Years in Practice</span></div>
+      <div class="ab-stat"><span class="ab-stat-n">99%</span><span class="ab-stat-l">Evidence Integrity Rate</span></div>
+      <div class="ab-stat"><span class="ab-stat-n">8</span><span class="ab-stat-l">Countries Served</span></div>
+    </div>
+  </div></div>
+
+  <!-- CERTS -->
+  <section class="sec bg-off"><div class="wrap">
+    <div style="text-align:center" class="rv">
+      <div class="eyebrow center">Certifications</div>
+      <h2>Our Credentials Speak<br>for Themselves</h2>
+      <p style="max-width:440px;margin:.8rem auto 0">Every certification represents rigorous examination, verified expertise, and professional standards.</p>
+    </div>
+    <div class="certs-grid rv">
+      <div class="cert-card"><div class="cert-logo">CHFI</div><h4>Certified Hacking Forensic Investigator</h4><p>EC-Council</p></div>
+      <div class="cert-card"><div class="cert-logo">GCFE</div><h4>GIAC Certified Forensic Examiner</h4><p>GIAC / SANS Institute</p></div>
+      <div class="cert-card"><div class="cert-logo">GCFA</div><h4>GIAC Certified Forensic Analyst</h4><p>GIAC / SANS Institute</p></div>
+      <div class="cert-card"><div class="cert-logo">EnCE</div><h4>EnCase Certified Examiner</h4><p>OpenText</p></div>
+      <div class="cert-card"><div class="cert-logo">GREM</div><h4>GIAC Reverse Engineering Malware</h4><p>GIAC / SANS Institute</p></div>
+      <div class="cert-card"><div class="cert-logo">CISSP</div><h4>Certified Information Systems Security Professional</h4><p>(ISC)²</p></div>
+      <div class="cert-card"><div class="cert-logo" style="font-size:.6rem">CySA+</div><h4>CompTIA Cybersecurity Analyst</h4><p>CompTIA</p></div>
+      <div class="cert-card"><div class="cert-logo">CEH</div><h4>Certified Ethical Hacker</h4><p>EC-Council</p></div>
+    </div>
+  </div></section>
+
+  <section class="cta-banner"><div class="wrap">
+    <div class="eyebrow center" style="color:var(--gold)">Work With Us</div>
+    <h2>Partner With a Team<br>That Puts Evidence First</h2>
+    <p>Whether you need forensic investigation, intelligence, or training, our team is ready to engage.</p>
+    <div class="cta-btns">
+      <button class="btn btn-gold"  onclick="showPage('contact')">Contact Us</button>
+      <button class="btn btn-white" onclick="showPage('services')">View Services</button>
+    </div>
+  </div></section>
+
+  <footer class="footer"><div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><div class="foot-logo"><div class="foot-mark">ZL</div>Zero<span>Loss</span></div><p>Specialized forensic solutions with precision, integrity, and legal rigor.</p></div>
+      <div class="foot-col"><h5>Navigation</h5><ul><li><span onclick="showPage('home')">Home</span></li><li><span onclick="showPage('services')">Services</span></li><li><span onclick="showPage('about')">About Us</span></li><li><span onclick="showPage('contact')">Contact</span></li></ul></div>
+      <div class="foot-col"><h5>Services</h5><ul><li><span onclick="showPage('services')">Malware Analysis</span></li><li><span onclick="showPage('services')">File Recovery</span></li><li><span onclick="showPage('services')">OSINT Investigations</span></li><li><span onclick="showPage('services')">Awareness Training</span></li></ul></div>
+      <div class="foot-col"><h5>Contact</h5><div class="fci"><span class="fc-label">Email</span><span>contact@zeroloss.io</span></div><div class="fci"><span class="fc-label">Phone</span><span>+855 XX XXX XXXX</span></div><div class="fci"><span class="fc-label">Hours</span><span>24/7 Emergency Line</span></div><div class="fci"><span class="fc-label">Based</span><span>Phnom Penh, Cambodia</span></div></div>
+    </div>
+    <div class="foot-bottom"><span>© 2025 ZeroLoss Forensic Solutions. All rights reserved.</span><span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></span></div>
+  </div></footer>
+</div><!-- /page-about -->
+
+
+<!-- ══════════════════════════════════════
+     CONTACT PAGE
+══════════════════════════════════════ -->
+<div id="page-contact" class="page">
+  <div class="ph"><div class="wrap">
+    <span class="ph-label">// Contact Us</span>
+    <h1>Let's Open<br>Your Case</h1>
+    <p>Reach out for a confidential consultation. Our forensic team responds within 2 hours or immediately for active incidents.</p>
+    <div class="breadcrumb"><span class="bc-link" onclick="showPage('home')">Home</span>&nbsp;/&nbsp;<span>Contact</span></div>
+  </div></div>
+
+  <section class="sec"><div class="wrap">
+    <div class="contact-layout">
+
+      <!-- LEFT: CONTACT INFO -->
+      <div class="contact-left rv">
+        <div class="eyebrow">Get in Touch</div>
+        <h2>We Respond<br>Within 2 Hours</h2>
+        <div class="dg"></div>
+        <p>All inquiries are treated with strict confidentiality. Whether responding to an active incident or planning proactively, our team is here to help.</p>
+        <div class="cc"><div class="cc-icon">📧</div><div><div class="cc-label">Email</div><div class="cc-val">contact@zeroloss.io</div><div class="cc-note">General & case inquiries</div></div></div>
+        <div class="cc"><div class="cc-icon">📞</div><div><div class="cc-label">Phone</div><div class="cc-val">+855 XX XXX XXXX</div><div class="cc-note">Mon–Fri, 8am–6pm ICT</div></div></div>
+        <div class="cc"><div class="cc-icon">📍</div><div><div class="cc-label">Location</div><div class="cc-val">Phnom Penh, Cambodia</div><div class="cc-note">Regional engagements available</div></div></div>
+        <div class="cc"><div class="cc-icon">⏱️</div><div><div class="cc-label">Response Time</div><div class="cc-val">Under 2 hours</div><div class="cc-note">All standard inquiries</div></div></div>
+        <div class="emerg-box">
+          <div class="emerg-badge">Active Incident?</div>
+          <h4>24/7 Emergency Hotline</h4>
+          <p>If you are experiencing an active breach, ransomware attack, or data loss event — call our emergency line immediately. Time is critical.</p>
+          <button class="btn btn-gold">📞 Call Emergency Line</button>
+        </div>
+      </div>
+
+      <!-- RIGHT: FORM -->
+      <div class="rv rv2">
+        <div class="form-panel">
+          <div class="form-head">
+            <h3>Submit a Case Inquiry</h3>
+            <p>Complete the form and a forensic consultant will be in touch shortly.</p>
+          </div>
+          <div class="form-body">
+            <form id="contactForm" onsubmit="submitForm(event)">
+              <div class="fgrid">
+                <div class="ff"><label>First Name <span class="req">*</span></label><input type="text" placeholder="e.g. Sophea" required/></div>
+                <div class="ff"><label>Last Name <span class="req">*</span></label><input type="text" placeholder="e.g. Ratha" required/></div>
+              </div>
+              <div class="ff"><label>Organization / Company</label><input type="text" placeholder="Your company or institution"/></div>
+              <div class="fgrid">
+                <div class="ff"><label>Email Address <span class="req">*</span></label><input type="email" placeholder="you@company.com" required/></div>
+                <div class="ff"><label>Phone Number</label><input type="tel" placeholder="+855 XX XXX XXXX"/></div>
+              </div>
+              <div class="ff">
+                <label>Service Required <span class="req">*</span></label>
+                <select required>
+                  <option value="">— Select a service —</option>
+                  <option>Malware Analysis</option>
+                  <option>File Recovery</option>
+                  <option>OSINT Investigation</option>
+                  <option>Awareness Training</option>
+                  <option>Emergency Incident Response</option>
+                  <option>General Forensic Consultation</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="ff">
+                <label>Case Urgency</label>
+                <div class="urgency-row">
+                  <input type="radio" name="urg" id="u1" class="urg-opt" value="standard" checked/>
+                  <label for="u1" class="urg-label">Standard (5–7 days)</label>
+                  <input type="radio" name="urg" id="u2" class="urg-opt" value="priority"/>
+                  <label for="u2" class="urg-label">Priority (2–3 days)</label>
+                  <input type="radio" name="urg" id="u3" class="urg-opt" value="emergency"/>
+                  <label for="u3" class="urg-label">🚨 Emergency</label>
+                </div>
+              </div>
+              <div class="ff"><label>Brief Description <span class="req">*</span></label><textarea placeholder="Describe the situation and what outcome you're looking for..." required></textarea></div>
+              <div class="form-notice">🔒&nbsp; All information is treated with strict confidentiality under our <strong>Non-Disclosure Agreement</strong>. We do not share client information with third parties.</div>
+              <div class="submit-row">
+                <button type="submit" class="btn btn-navy" id="submitBtn">Submit Inquiry →</button>
+                <span class="submit-note">We'll respond within 2 hours</span>
+              </div>
+            </form>
+            <div class="form-success" id="formSuccess">
+              <div class="succ-icon">✅</div>
+              <h4>Inquiry Received</h4>
+              <p>A ZeroLoss consultant will contact you within 2 hours to discuss your case in confidence.</p>
+              <p style="margin-top:.7rem;font-size:.76rem;color:var(--g400)">Case reference: <strong>#ZL-2025-<span id="caseRef"></span></strong></p>
+              <button class="btn btn-outline" onclick="showPage('home')" style="margin-top:1.5rem">Return to Home</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div></section>
+
+  <!-- FAQ -->
+  <section class="sec bg-off"><div class="wrap">
+    <div style="text-align:center" class="rv">
+      <div class="eyebrow center">FAQ</div>
+      <h2>Common Questions</h2>
+    </div>
+    <div class="faq-grid rv">
+      <div class="faq-item"><div class="faq-q">How quickly can ZeroLoss respond to an active incident?</div><div class="faq-a">For emergency engagements, our team can begin remote forensic response within 1–2 hours. On-site deployment in Phnom Penh can typically be arranged within 4 hours.</div></div>
+      <div class="faq-item"><div class="faq-q">Is my information kept confidential?</div><div class="faq-a">Absolutely. All client communications and case details are protected under strict NDA and professional confidentiality obligations. We do not disclose client cases under any circumstances.</div></div>
+      <div class="faq-item"><div class="faq-q">Will your forensic reports hold up in court?</div><div class="faq-a">Yes. All ZeroLoss engagements follow internationally recognized forensic standards and chain-of-custody protocols. Our reports are structured to be admissible as evidence in legal proceedings.</div></div>
+      <div class="faq-item"><div class="faq-q">Do you work with organizations outside Cambodia?</div><div class="faq-a">Yes. While headquartered in Phnom Penh, we provide remote services across Southeast Asia and can arrange on-site deployment to neighboring countries for complex engagements.</div></div>
+      <div class="faq-item"><div class="faq-q">How long does a typical forensic investigation take?</div><div class="faq-a">A standard malware analysis or file recovery can be completed in 2–5 business days. Complex OSINT investigations may require 2–4 weeks depending on scope.</div></div>
+      <div class="faq-item"><div class="faq-q">What formats are your reports delivered in?</div><div class="faq-a">All engagements include a detailed technical report and an executive summary. We also provide law enforcement handoff packages, STIX/MISP IOC exports, and verbal briefings on request.</div></div>
+    </div>
+  </div></section>
+
+  <footer class="footer"><div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><div class="foot-logo"><div class="foot-mark">ZL</div>Zero<span>Loss</span></div><p>Specialized forensic solutions with precision, integrity, and legal rigor.</p></div>
+      <div class="foot-col"><h5>Navigation</h5><ul><li><span onclick="showPage('home')">Home</span></li><li><span onclick="showPage('services')">Services</span></li><li><span onclick="showPage('about')">About Us</span></li><li><span onclick="showPage('contact')">Contact</span></li></ul></div>
+      <div class="foot-col"><h5>Services</h5><ul><li><span onclick="showPage('services')">Malware Analysis</span></li><li><span onclick="showPage('services')">File Recovery</span></li><li><span onclick="showPage('services')">OSINT Investigations</span></li><li><span onclick="showPage('services')">Awareness Training</span></li></ul></div>
+      <div class="foot-col"><h5>Contact</h5><div class="fci"><span class="fc-label">Email</span><span>contact@zeroloss.io</span></div><div class="fci"><span class="fc-label">Phone</span><span>+855 XX XXX XXXX</span></div><div class="fci"><span class="fc-label">Hours</span><span>24/7 Emergency Line</span></div><div class="fci"><span class="fc-label">Based</span><span>Phnom Penh, Cambodia</span></div></div>
+    </div>
+    <div class="foot-bottom"><span>© 2025 ZeroLoss Forensic Solutions. All rights reserved.</span><span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></span></div>
+  </div></footer>
+</div><!-- /page-contact -->
+
+
+<!-- SCROLL-TO-TOP BUTTON -->
+<button class="scrolltop" id="scrollTop" onclick="scrollToTop()">↑</button>
+
+<!-- JavaScript — loaded last for performance -->
+<script src="zeroloss.js"></script>
+
+</body>
+</html>
